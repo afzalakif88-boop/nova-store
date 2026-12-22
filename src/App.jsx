@@ -564,9 +564,12 @@ function App() {
         </section>
       )}
 
-      <footer className="footer">
-        <p>© 2026 NOVA. All rights reserved.</p>
-      </footer>
+      
+<footer className="footer">
+  <p>© 2026 NOVA. All rights reserved.</p>
+  <p>Personal Portfolio Project • Demo Only • No Real Payments</p>
+</footer>
+
 
       {showAuth && (
         <Auth

@@ -14,3 +14,12 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Project Notice
+
+NOVA is a personal portfolio project built for learning and demonstration purposes.
+
+- Products are fetched from the DummyJSON API.
+- Supabase is used for authentication and database functionality.
+- No real payments are accepted.
+- This project is not intended for commercial sales.
